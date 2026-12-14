@@ -1,0 +1,13 @@
+# KPI definitions
+- Recency: analysis date minus last purchase date (days).
+- Frequency: distinct orders per customer in observation window.
+- Monetary: net revenue/customer (VND).
+- RFM score: quintile scores; recency score is reversed so recent = high.
+- Segment share: segment customers / all customers.
+- Revenue share: segment revenue / total revenue.
+- AOV: net revenue / distinct orders.
+- Revenue/customer: historical net revenue / customers, not predictive CLV.
+- CTR: clicks / impressions (weighted ratio).
+- Cost per attributed order: spend / platform-attributed orders; not incremental CPA.
+- Predictive CLV: discounted expected future contribution margin; not implemented here.
+- Churn risk: requires a future-window outcome label and point-in-time features.

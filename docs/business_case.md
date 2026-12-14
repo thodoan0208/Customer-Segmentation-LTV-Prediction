@@ -1,0 +1,2 @@
+# Business case
+CRM and marketing teams need to understand customer recency, frequency, monetary value, lifecycle and re-engagement priority. This project builds RFM scoring, business-rule segments, exploratory clustering, historical value views and churn-risk framing, connected to advertising, products and inventory. Use outputs to prioritize retention tests, onboarding, loyalty and inventory-aware campaigns. Measure impact through randomized holdouts and incremental contribution margin. Synthetic results do not establish actual revenue lift or savings.
